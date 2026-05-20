@@ -1,0 +1,149 @@
+Node 0 Fatal signal raised sig = Segmentation fault
+ f3cd756c úKýJ°—(
+ f3cd756c úKýJ°—(
+ f3cd756c úKýJ°—(
+ f3cd756c úKýJ°—(
+ f3cd756c úKýJ°—(
+ f3cd756c úKýJ°—(
+ f3cd756c úKýJ°—(
+ f3cd756c úKýJ°—(
+ f3cd756c úKýJ°—(
+ f3cd756c úKýJ°—(
+ f3cd756c úKýJ°—(
+ f3cd756c úKýJ°—(
+ f3cd756c úKýJ°—(
+ f3cd756c úKýJ°—(
+ f3cd756c úKýJ°—(
+ f3cd756c úKýJ°—(
+ f3cd756c úKýJ°—(
+Node 0 Fatal signal raised sig = Segmentation fault
+ 30dce480 CX_Primitive_Error
+ 173e820 seh_filter_exe
+ 30e4b650 logical_right_shift
+ eb0fe720 _C_specific_handler
+ 3bc6260 _chkstk
+ 3a71d90 RtlLocateExtendedFeature
+ 3bc5c10 KiUserExceptionDispatcher
+ 3068acc0 Exchange_Solution
+ 306d8100 Fixed_Cycle
+ 306d8100 Fixed_Cycle
+ 306d4350 AMG_Solve
+ 306f0a30 Fill_AMG_Controls_Scalar
+ 306f0a30 Fill_AMG_Controls_Scalar
+ 306fbac0 Block_Solve
+ 306f6af0 LinearSolve
+ 2e37a3d0 Solve_P
+ 2e37a3d0 Solve_P
+ 2e29f690 Solve_Flow
+ 2e1b0140 Solve_flow_global
+ 2d760eb0 Models_Send_update_solve
+ 2e1c6700 solver_update
+ 2e1c2920 Flow_Iterate
+ 2d618eb0 mouse_split
+ 30e356d0 eval
+ 2d73a000 PRF_Command_Start
+ 2d73c840 PRF_Node_repl
+ 2d748cd0 Delay_Error
+ 30e4b650 logical_right_shift
+ 27be8c0 BaseThreadInitThunk
+ 3aec510 RtlUserThreadStart
+Node 0 Fatal signal raised sig = Segmentation fault
+ ceece480 CX_Primitive_Error
+ 173e820 seh_filter_exe
+ cef4b650 logical_right_shift
+ eb0fe720 _C_specific_handler
+ eb0fe720 _C_specific_handler
+ eb0fe720 _C_specific_handler
+ eb0fe720 _C_specific_handler
+ cd7fbe00 Init_Iface_Corner_Shadow_Node_Value
+ cd7c1660 GAN_Limit_Scalar_Derivatives
+ cd7e08e0 Scalar_Reconstruction
+ cc39f690 Solve_Flow
+ cc2b0140 Solve_flow_global
+ cb860eb0 Models_Send_update_solve
+ cc2c6700 solver_update
+ cc2c2920 Flow_Iterate
+ cb718eb0 mouse_split
+ cef356d0 eval
+ cb83a000 PRF_Command_Start
+ cb83c840 PRF_Node_repl
+ cb848cd0 Delay_Error
+ cef4b650 logical_right_shift
+ cef4b650 logical_right_shift
+ cef4b650 logical_right_shift
+Node 0 Fatal signal raised sig = Segmentation fault
+ 70e7e480 CX_Primitive_Error
+ 173e820 seh_filter_exe
+ 70efb650 logical_right_shift
+ eb0fe720 _C_specific_handler
+ 3bc6260 _chkstk
+ 3a71d90 RtlLocateExtendedFeature
+ 3bc5c10 KiUserExceptionDispatcher
+ 7073acc0 Exchange_Solution
+ 7073acc0 Exchange_Solution
+ 70788100 Fixed_Cycle
+ 70788100 Fixed_Cycle
+ 70784350 AMG_Solve
+ 707a0a30 Fill_AMG_Controls_Scalar
+ 707a0a30 Fill_AMG_Controls_Scalar
+ 707abac0 Block_Solve
+ 707a6af0 LinearSolve
+ 6e42a3d0 Solve_P
+ 6e42a3d0 Solve_P
+ 6e34f690 Solve_Flow
+ 6e260140 Solve_flow_global
+ 6d810eb0 Models_Send_update_solve
+ 6e276700 solver_update
+ 6e272920 Flow_Iterate
+ 6d6c8eb0 mouse_split
+ 70ee56d0 eval
+ 6d7ea000 PRF_Command_Start
+ 6d7ec840 PRF_Node_repl
+ 6d7f8cd0 Delay_Error
+ 70efb650 logical_right_shift
+ 27be8c0 BaseThreadInitThunk
+ 3aec510 RtlUserThreadStart
+Node 0 Fatal signal raised sig = Segmentation fault
+ 4d6e480 CX_Primitive_Error
+ 173e820 seh_filter_exe
+ 4deb650 logical_right_shift
+ 4deb650 logical_right_shift
+ 3bc6260 _chkstk
+ 3a71d90 RtlLocateExtendedFeature
+ 3bc5c10 KiUserExceptionDispatcher
+ 2c7ccb0 Check_If_Relabel_Needed
+ 2c7d860 Label_Nodes_If_Needed
+ 2c7d830 Get_Node_Count
+ 160d1e0 cx_strdup
+ 4dd56d0 eval
+ 16da000 PRF_Command_Start
+ 16dc840 PRF_Node_repl
+ 16e8cd0 Delay_Error
+ 4deb650 logical_right_shift
+ 27be8c0 BaseThreadInitThunk
+ 3aec510 RtlUserThreadStart
+Node 0 Fatal signal raised sig = Segmentation fault
+ f353e480 CX_Primitive_Error
+ f353e480 CX_Primitive_Error
+ f35bb650 logical_right_shift
+ 9841e720 _C_specific_handler
+ b7e26260 _chkstk
+ b7cd1d90 RtlLocateExtendedFeature
+ b7e25c10 KiUserExceptionDispatcher
+ f1e6be00 Init_Iface_Corner_Shadow_Node_Value
+ f1e4a2e0 Relax_Scalar_Gradient
+ f1e49210 Vector_Reconstruction
+ f0ad4620 Velocity_Derivatives
+ f0a0f690 Solve_Flow
+ f0920140 Solve_flow_global
+ efed0eb0 Models_Send_update_solve
+ f0936700 solver_update
+ f0932920 Flow_Iterate
+ efd88eb0 mouse_split
+ f35a56d0 eval
+ efeaa000 PRF_Command_Start
+ efeac840 PRF_Node_repl
+ efeb8cd0 Delay_Error
+ f35bb650 logical_right_shift
+ b720e8c0 BaseThreadInitThunk
+ b7d4c510 RtlUserThreadStart

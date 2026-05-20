@@ -1,0 +1,34 @@
+
+Transcript file has been opened in append mode. Time stamp=21:53:54, 11 Dec 2025 Egypt Standard Time.
+Transcript Start Time:  21:53:54, 11 Dec 2025 Egypt Standard Time 
+Current Directory: "C:\Users\Engy"
+
+Build Time: Jun 16 2025 10:42:46 EDT 
+Executable Path: E:/ANSYS 2025/ANSYS Inc/ANSYS Student/v252/fluent/ntbin/win64/fluent.exe
+
+-------------------------------------------------------------------------------------------
+ID    Hostname         Core  O.S.         PID    Vendor                                   
+-------------------------------------------------------------------------------------------
+n0*   LAPTOP-P7D44K18  1/12  Windows-x64  15996  AMD Ryzen 5 7535HS with Radeon Graphics  
+host  LAPTOP-P7D44K18        Windows-x64  21568  AMD Ryzen 5 7535HS with Radeon Graphics  
+
+MPI Option Selected: intel
+Selected system interconnect: default
+-------------------------------------------------------------------------------------------
+
+Cortex Process ID: 8844 
+License Server Path: () 
+Initialization based on settings...
+
+==============================================================================
+
+Node 999999: Process 21568: Received signal SIGSEGV.
+
+==============================================================================
+ Error in the fluent (fl) process : connection reset
+
+===============Message from the Cortex Process================================
+
+Fatal error in one of the compute processes.
+
+==============================================================================

@@ -1,0 +1,28 @@
+
+Error [node 999999] [time 12/11/25 21:19:56] Abnormal Exit!
+Node 999999 Fatal signal raised sig = Segmentation fault
+ 44eddc60 CX_Primitive_Error
+ b4e9e820 seh_filter_exe
+ 44f53180 logical_right_shift
+ 9841e720 _C_specific_handler
+ b7e26260 _chkstk
+ b7cd1d90 RtlLocateExtendedFeature
+ b7e25c10 KiUserExceptionDispatcher
+ 449e33c0 Reset_Shared_Memory_Warning_Flags
+ 44f3d1f0 eval
+ 44f3d1f0 eval
+ 44f3d1f0 eval
+ 44f3d1f0 eval
+ 44f3f6b0 set_cc
+ 44f40100 eval_errprotect
+ 44f3d1f0 eval
+ 44f3d1f0 eval
+ 44f3d1f0 eval
+ 44f3d1f0 eval
+ 44f3f6b0 set_cc
+ 44f40100 eval_errprotect
+ 44eded20 CX_Interpret_String
+ 42b539f0 rpgetvar_errprotect
+ 44f53180 logical_right_shift
+ b720e8c0 BaseThreadInitThunk
+ b7d4c510 RtlUserThreadStart
